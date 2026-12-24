@@ -45,4 +45,4 @@ On each hook event the plugin runs one program from its `libexec` folder. The pr
 
 ## Tested
 
-Cowork cloud tasks on Linux x86-64. The Linux arm64 build and the macOS build are included and are not tested through the plugin yet.
+Claude Code on a Mac with Apple Silicon, and Cowork cloud tasks on Linux x86-64. The Linux arm64 build is included and is not tested yet.
