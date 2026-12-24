@@ -4,6 +4,16 @@ Records what Claude did in Claude Code and in Cowork tasks, signs the record, an
 
 The pack it exports uses the same format and the same open-source verifier, scrutari-verify, as the Scrutari gateway.
 
+## Install
+
+In Claude Code, run this in your shell, then start a new session:
+
+```
+claude plugin install scrutari-recorder --marketplace scrutari-ai/scrutari-recorder-plugin
+```
+
+It needs Claude Code 2.1.292 or later.
+
 ## What you can ask for
 
 As Claude works, the plugin writes down each prompt, tool call and tool result. Ask Claude for:
