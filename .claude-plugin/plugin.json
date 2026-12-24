@@ -1,0 +1,10 @@
+{
+  "name": "scrutari-recorder",
+  "displayName": "Scrutari Recorder",
+  "version": "0.1.0",
+  "description": "Records what Claude did in a session, signs the record, shows it on one page and exports a pack that scrutari-verify checks.",
+  "author": {
+    "name": "Scrutari AI"
+  },
+  "license": "Apache-2.0"
+}
